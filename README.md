@@ -16,7 +16,7 @@ Kurikulum, Harga (`id="harga"`), Syarat Langganan & Refund, FAQ +
 disclaimer risiko, Kontak (WA 0821 4044 2252).
 
 Harga paket edukasi: Basic GRATIS bulan pertama (normal Rp309.000),
-Advanced Rp590.000/bln, Pro Rp1.590.000/bln. CTA ke simulator demo
+Advanced Rp590.000/bln, Pro Rp990.000/bln. CTA ke simulator demo
 https://miratrade.biz.id/?install=1.
 
 ## Cara deploy ke Vercel (dilakukan pengguna)
